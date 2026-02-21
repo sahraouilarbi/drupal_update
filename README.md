@@ -42,7 +42,7 @@ chmod +x drupal-update.sh
 ```
 
 3.  Copiez le contenu du script depuis GitHub (format **Raw**) et collez-le dans votre fichier :
-    - Lien Raw : `https://raw.githubusercontent.com/votre-nom/drupal_updater/main/drupal-update.sh`
+    - Lien Raw : `https://raw.githubusercontent.com/sahraouilarbi/drupal_updater/main/drupal-update.sh`
 
 ## Utilisation
 
