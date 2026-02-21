@@ -9,7 +9,7 @@ Un script Bash simple et efficace pour mettre à jour les modules Drupal et le c
 - 📥 **Composer** : Gère l'installation des modules via `composer require`.
 - ⚙️ **Drush Automation** :
     - Mise à jour de la base de données (`updb`)
-    - Mise à jour des traductions (`locale:update`)
+    - Mise à jour des traductions (`locale:update`) (nécessite le module `locale` / Interface Translation actif)
     - Export de la configuration (`config:export`)
     - Exécution du Cron
     - Reconstruction du cache (`cr`)
@@ -21,7 +21,8 @@ Un script Bash simple et efficace pour mettre à jour les modules Drupal et le c
 - Composer (`composer.phar` doit être présent dans `public_html`)
 - Drush installé et accessible via `vendor/bin/drush`
 - Dossier `public_html` contenant l'installation Drupal.
-- **Module `backup_migrate`** installé sur le site Drupal pour les sauvegardes automatiques.
+- **Module `backup_migrate`** installé pour les sauvegardes.
+- **Module `locale`** (Interface Translation) activé pour les mises à jour de traduction.
 
 ## Installation
 
