@@ -26,11 +26,19 @@ Un script Bash simple et efficace pour mettre à jour les modules Drupal et le c
 
 ## Installation
 
-Clonez ce repo ou téléchargez le script :
+Pour des raisons de sécurité, ce script doit être installé dans le dossier **parent** de `public_html` (au-dessus du dossier web public).
+
+1.  Clonez ce repo ou téléchargez le script :
 
 ```bash
-git clone https://github.com/votre-compte/drupal_updater.git
-cd drupal_updater
+cd /chemin/vers/votre/projet
+git clone https://github.com/votre-nom/drupal_updater.git
+# Ou copiez simplement le script si vous ne voulez pas tout le repo
+```
+
+2.  Rendez le script exécutable :
+
+```bash
 chmod +x drupal-update.sh
 ```
 
