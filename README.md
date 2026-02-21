@@ -5,7 +5,7 @@ Un script Bash simple et efficace pour mettre à jour les modules Drupal et le c
 ## Fonctionnalités
 
 - 🚀 **Mode Maintenance** : Active automatiquement le mode maintenance avant la mise à jour et le désactive après.
-- 📦 **Sauvegarde** : Effectue une sauvegarde rapide via `Drush Backup and Migrate`.
+- 📦 **Sauvegarde** : Effectue une sauvegarde rapide via `Drush Backup and Migrate` (nécessite le module Drupal `backup_migrate` installé).
 - 📥 **Composer** : Gère l'installation des modules via `composer require`.
 - ⚙️ **Drush Automation** :
     - Mise à jour de la base de données (`updb`)
@@ -21,6 +21,7 @@ Un script Bash simple et efficace pour mettre à jour les modules Drupal et le c
 - Composer (`composer.phar` doit être présent dans `public_html`)
 - Drush installé et accessible via `vendor/bin/drush`
 - Dossier `public_html` contenant l'installation Drupal.
+- **Module `backup_migrate`** installé sur le site Drupal pour les sauvegardes automatiques.
 
 ## Installation
 
